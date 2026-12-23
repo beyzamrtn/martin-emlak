@@ -1,2 +1,5 @@
-flask==3.0.3flask==3.0.3
+flask
+numpy
+scikit-learn
+
 
